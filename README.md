@@ -1,16 +1,47 @@
-# React + Vite
+# Potter Books
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Identificação
 
-Currently, two official plugins are available:
+- **Nome:** Giovanna Cavalcanti Melo
+- **Matrícula:** 01828278
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Descrição
 
-## React Compiler
+Aplicação web para consultar o catálogo de livros da série Harry Potter e visualizar os detalhes de cada livro. Os dados são carregados pela API [Potter API](https://potterapi-fedeperin.vercel.app/).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologias utilizadas
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- Vite
+- CSS
+- Potter API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Pré-requisitos
+
+- Node.js 20.19+ ou 22.12+
+- npm (instalado junto com o Node.js)
+- Conexão com a internet para consultar os dados da API
+
+## Como executar o projeto
+
+1. Abra um terminal na pasta do projeto.
+2. Instale as dependências:
+
+   ```bash
+   npm install
+   ```
+
+3. Inicie o servidor de desenvolvimento:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Acesse no navegador o endereço exibido no terminal (por padrão, `http://localhost:5173/`).
+
+Para gerar a versão de produção, execute:
+
+```bash
+npm run build
+```
